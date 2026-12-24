@@ -22,15 +22,17 @@ Hacemos sistemas de gestión, páginas web y tiendas online para pymes de Paragu
 
 ### Servicios
 
-| Servicio | Qué incluye | Precio |
-|---|---|---|
-| **Páginas web** | Para comercios, servicios y profesionales. Se ven bien en el celular y las consultas llegan al WhatsApp. [Demos de 33 rubros](https://demosweb.elbrux.com) | Desde Gs. 150.000 por mes |
-| **Tienda online** | Catálogo y stock, con pedidos que se cierran por WhatsApp | Desde Gs. 200.000 por mes |
-| **Sistema de facturación** | Ventas, caja en varias monedas, comisiones y facturas | Gs. 300.000 por mes por sucursal |
-| **Chatbot de WhatsApp** | Atiende turnos, pedidos y preguntas frecuentes a cualquier hora | Gs. 250.000 por mes |
-| **Facturación electrónica** | Conexión de tu sistema con el SIFEN: facturas y notas de crédito electrónicas, con el KuDE en A4 o en ticket | A cotizar |
-| **Prospección de clientes** | Los negocios que pueden comprarte, por rubro y zona, en Excel y con el WhatsApp listo | Desde Gs. 350.000 por búsqueda |
-| **Sistemas a medida** | Recursos humanos, talleres, gastronomía o lo que tu empresa necesite | Presupuesto después del relevamiento |
+| Servicio | Qué incluye |
+|---|---|
+| **Páginas web** | Para comercios, servicios y profesionales. Se ven bien en el celular y las consultas llegan al WhatsApp. [Demos de 72 rubros](https://demosweb.elbrux.com) |
+| **Tienda online** | Catálogo y stock, con pedidos que se cierran por WhatsApp |
+| **Sistema de facturación** | Ventas, caja en varias monedas, comisiones y facturas |
+| **Chatbot de WhatsApp** | Atiende turnos, pedidos y preguntas frecuentes a cualquier hora |
+| **Facturación electrónica** | Conexión de tu sistema con el SIFEN: facturas y notas de crédito electrónicas, con el KuDE en A4 o en ticket |
+| **Prospección de clientes** | Los negocios que pueden comprarte, por rubro y zona, en Excel y con el WhatsApp listo |
+| **Sistemas a medida** | Recursos humanos, talleres, gastronomía o lo que tu empresa necesite |
+
+Precios por [WhatsApp](https://wa.me/595987245103): te respondemos al instante.
 
 ### Cómo trabajamos
 
