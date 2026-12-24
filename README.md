@@ -11,7 +11,7 @@
   <a href="https://www.instagram.com/elbruxsys/"><img src="https://img.shields.io/badge/Instagram-1e293b?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"></a>
 </p>
 
-Hacemos sistemas de gestión, páginas web y tiendas online para pymes de Paraguay, desde Alto Paraná. Conocemos tu negocio, desarrollamos la solución, la instalamos y la mantenemos funcionando.
+Hacemos sistemas de gestión, páginas web, tiendas online y automatizaciones para pymes de Paraguay, desde Alto Paraná. Conocemos tu negocio, desarrollamos la solución, la instalamos y la mantenemos funcionando.
 
 ### Sistemas
 
@@ -29,6 +29,7 @@ Hacemos sistemas de gestión, páginas web y tiendas online para pymes de Paragu
 | **Sistema de facturación** | Ventas, caja en varias monedas, comisiones y facturas |
 | **Chatbot de WhatsApp** | Atiende turnos, pedidos y preguntas frecuentes a cualquier hora |
 | **Facturación electrónica** | Conexión de tu sistema con el SIFEN: facturas y notas de crédito electrónicas, con el KuDE en A4 o en ticket |
+| **Automatizaciones** | Tareas repetitivas que se hacen solas con n8n o Python: pedidos que se anotan, reportes por WhatsApp o correo, recordatorios de cobro y programas conectados entre sí |
 | **Prospección de clientes** | Los negocios que pueden comprarte, por rubro y zona, en Excel y con el WhatsApp listo |
 | **Sistemas a medida** | Recursos humanos, talleres, gastronomía o lo que tu empresa necesite |
 
